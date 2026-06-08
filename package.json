@@ -16,6 +16,6 @@
     },
     "devDependencies": {
         "@biomejs/biome": "^1.9.4",
-        "turbo": "^2.0.14"
+        "turbo": "^2.9.14"
     }
 }
